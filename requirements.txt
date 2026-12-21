@@ -1,0 +1,26 @@
+langchain
+Langchain-community
+pypdf
+rapidocr-onnxruntime
+pytesseract
+pdfplumber
+pdfminer.six
+beautifulsoup4
+
+# Core LangChain packages
+langchain
+langchain-core
+langchain-text-splitters
+langchain-experimental
+
+# OpenAI integration (for models and embeddings)
+langchain-openai
+
+# Token counting for text splitters
+tiktoken
+
+# kernel for jupyter noteboks
+ipykernel
+
+# colored text in terminal
+termcolor
