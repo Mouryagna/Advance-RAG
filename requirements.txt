@@ -24,3 +24,9 @@ ipykernel
 
 # colored text in terminal
 termcolor
+
+langchain-ollama
+ollama
+
+langchain-openai
+openai
